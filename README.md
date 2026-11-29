@@ -1,5 +1,9 @@
 # news-image-20261129
 
+[![make.fun](https://make.fun/badge/news-image-20261129.svg)](https://make.fun/bounty/news-image-20261129)
+[![rank](https://make.fun/badge/news-image-20261129/MDRAKIB222/news-image-20261129/rank.svg)](https://make.fun/bounty/news-image-20261129)
+[![reward](https://make.fun/badge/news-image-20261129/MDRAKIB222/news-image-20261129/reward.svg)](https://make.fun/bounty/news-image-20261129)
+
 One image summing up Sunday 29 November 2026's world news, for the
 make.fun bounty `news-image-20261129` ($100).
 
