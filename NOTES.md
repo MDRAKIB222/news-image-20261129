@@ -109,7 +109,12 @@ single-source roundups). Death tolls are given as reported ("about 60",
 
 ## Commit
 
-Full 40-char commit sha: <see git log — filled in at commit time below>
+Full 40-char commit sha of the local build commit (main.py, README.md,
+LICENSE, .makefun/owner.json, and this NOTES.md's pre-sha text):
+`da433f910f23af0a0a3f80339ffc807879ba1ceb`
+Note: this NOTES.md line naming the sha was added after that commit, so the
+coordinator should make a fresh commit when pushing to the GitHub repo; the
+sha above identifies the entry code as built and tested here.
 
 ## For the coordinator (submit step — NOT done by this build)
 
